@@ -1,6 +1,6 @@
 # GitHub Üzerinden Otomatik `.apk` Alma Rehberi
 
-Bu proje GitHub'a yüklendiği anda **GitHub Actions** otomatik olarak çalışır ve kurulum gerektirmeden doğrudan telefonunuza indirebileceğiniz **`SahinVIPTransfer-debug.apk`** dosyasını üretir.
+Bu proje GitHub'a yüklendiği anda **GitHub Actions** otomatik olarak çalışır ve kurulum gerektirmeden doğrudan telefonunuza indirebileceğiniz **`SahinTaksi-debug.apk`** dosyasını üretir.
 
 ---
 
@@ -19,7 +19,7 @@ Bu proje GitHub'a yüklendiği anda **GitHub Actions** otomatik olarak çalış�
 git init
 git branch -M main
 git add .
-git commit -m "Sahin VIP Transfer Android uygulamasi ve otomatik APK workflow"
+git commit -m "Sahin Taksi Android uygulamasi ve otomatik APK workflow"
 git remote add origin https://github.com/seri67324-stack/REPO_ADINIZ.git
 git push -u origin main
 ```
@@ -44,7 +44,7 @@ Windows Gezgini'nden sürükle-bırak yaparken şu klasör ve dosyaları seçin:
 Dosyaları yükledikten sonra ~2-3 dakika içinde derleme biter ve APK'yı **iki yerden** indirebilirsiniz:
 
 1. **Sağ Taraftaki `Releases` Bölümünden (Doğrudan Tek Tık `.apk`):**
-   - Repo ana sayfasında sağ taraftaki **Releases** başlığı altında **"Şahin VIP Transfer - Güncel Android APK"** görünür.
-   - Tıklayıp doğrudan **`SahinVIPTransfer-debug.apk`** dosyasını telefonunuza indirebilirsiniz (`.zip` açmanıza bile gerek kalmaz).
+   - Repo ana sayfasında sağ taraftaki **Releases** başlığı altında **"Şahin Taksi - Güncel Android APK"** görünür.
+   - Tıklayıp doğrudan **`SahinTaksi-debug.apk`** dosyasını telefonunuza indirebilirsiniz (`.zip` açmanıza bile gerek kalmaz).
 2. **Üstteki `Actions` Sekmesinden:**
-   - Üst menüden **Actions** → en üstteki yeşil tikli **Android APK Derle** çalışmasına tıklayın → en alttaki **Artifacts** kısmından **`SahinVIPTransfer-APK`** paketini indirebilirsiniz.
+   - Üst menüden **Actions** → en üstteki yeşil tikli **Android APK Derle** çalışmasına tıklayın → en alttaki **Artifacts** kısmından **`SahinTaksi-APK`** paketini indirebilirsiniz.

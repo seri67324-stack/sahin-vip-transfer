@@ -12,8 +12,8 @@ android {
         applicationId = "com.sahintaksi.app"
         minSdk = 24
         targetSdk = 35
-        versionCode = 2
-        versionName = "2.0.0"
+        versionCode = 3
+        versionName = "3.0.0"
     }
 
     buildTypes {
@@ -55,6 +55,9 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
+
+    // OpenStreetMap haritası (API anahtarı gerektirmez)
+    implementation("org.osmdroid:osmdroid-android:6.1.20")
 
     // Google Play Services Konum (FusedLocationProviderClient - Yüksek Doğruluk GPS)
     implementation("com.google.android.gms:play-services-location:21.3.0")

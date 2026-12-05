@@ -1,4 +1,4 @@
-name: Android APK Derle (Sahin VIP Transfer)
+name: Android APK Derle (Sahin Taksi)
 
 on:
   push:
@@ -43,13 +43,13 @@ jobs:
       - name: APK Dosyasını İsimlendir
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/SahinVIPTransfer-debug.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/SahinTaksi-debug.apk
 
       - name: Actions Sekmesine İndirilebilir APK Yükle (Artifact)
         uses: actions/upload-artifact@v4
         with:
-          name: SahinVIPTransfer-APK
-          path: dist/SahinVIPTransfer-debug.apk
+          name: SahinTaksi-APK
+          path: dist/SahinTaksi-debug.apk
           if-no-files-found: error
           retention-days: 90
 
@@ -58,11 +58,11 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest-apk
-          name: "Şahin VIP Transfer - Güncel Android APK"
+          name: "Şahin Taksi - Güncel Android APK"
           body: |
-            ### 🚖 Şahin VIP Transfer (Turizm & Özel Karşılama)
+            ### 🚖 Şahin Taksi (Turizm & Özel Karşılama)
             Bu sürüm GitHub Actions tarafından otomatik olarak derlenmiştir.
-            Doğrudan aşağıdaki **`SahinVIPTransfer-debug.apk`** dosyasını telefonunuza indirip kurabilirsiniz.
-          files: dist/SahinVIPTransfer-debug.apk
+            Doğrudan aşağıdaki **`SahinTaksi-debug.apk`** dosyasını telefonunuza indirip kurabilirsiniz.
+          files: dist/SahinTaksi-debug.apk
           prerelease: false
           make_latest: true
