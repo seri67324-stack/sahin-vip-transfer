@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">شاهين للنقل السياحي VIP</string>
+    <string name="app_subtitle">خدمة النقل السياحي والاستقبال الخاص</string>
+
+    <!-- علامات التبويب -->
+    <string name="tab_call">طلب سيارة VIP</string>
+    <string name="tab_track">تتبع السيارة</string>
+    <string name="tab_history">طلباتي</string>
+
+    <!-- حالات الطلب -->
+    <string name="status_idle">جاهز لطلب خدمة النقل السياحي الخاص</string>
+    <string name="status_fetching_location">1/4 • جاري تحديد موقع GPS بدقة عالية...</string>
+    <string name="status_whatsapp_ready">2/4 • تم تجهيز وإرسال الطلب عبر واتساب</string>
+    <string name="status_vehicle_en_route">3/4 • السيارة في الطريق إليك (التتبع المباشر مفعل)</string>
+    <string name="status_vehicle_arriving">4/4 • اقتربت السيارة / وصلت إلى موقعك!</string>
+
+    <!-- فئة السيارة VIP -->
+    <string name="section_vehicle_class">اختر فئة سيارة VIP</string>
+    <string name="vehicle_vito_title">مرسيدس فيتو VIP</string>
+    <string name="vehicle_vito_cap">1-6 ركاب • 6 حقائب</string>
+    <string name="vehicle_sprinter_title">مرسيدس سبرينتر</string>
+    <string name="vehicle_sprinter_cap">7-16 راكب • مجموعات</string>
+    <string name="vehicle_sedan_title">سيدان رجال الأعمال</string>
+    <string name="vehicle_sedan_cap">1-3 ركاب • خاص</string>
+
+    <!-- سيناريوهات السياحة السريعة -->
+    <string name="section_quick_scenarios">اختر نوع الخدمة السياحية السريعة</string>
+    <string name="scenario_airport">✈️ توصيل المطار</string>
+    <string name="scenario_hotel">🏨 الفندق / الإقامة</string>
+    <string name="scenario_tour">🗺️ جولة سياحية يومية</string>
+    <string name="scenario_intercity">🛣️ نقل بين المدن</string>
+
+    <!-- نصوص السيناريوهات الجاهزة -->
+    <string name="preset_airport">استقبال وتوصيل المطار VIP</string>
+    <string name="preset_hotel">نقل خاص من وإلى الفندق / مقر الإقامة</string>
+    <string name="preset_tour">جولة سياحية يومية خاصة مع سائق</string>
+    <string name="preset_intercity">نقل خاص VIP بين المدن</string>
+
+    <!-- حقول النموذج -->
+    <string name="section_trip_details">تفاصيل الرحلة والاستقبال (اختياري)</string>
+    <string name="label_guest_name">اسم الضيف / لوحة الاستقبال</string>
+    <string name="hint_guest_name">مثال: السيد أحمد العلي</string>
+    <string name="label_flight_code">رقم الرحلة / وقت الاستلام</string>
+    <string name="hint_flight_code">مثال: TK1984 • 16:30</string>
+    <string name="label_destination">الوجهة / مسار الجولة / الفندق أو المطار</string>
+    <string name="hint_destination">مثال: مطار إسطنبول، فندق سلطان أحمد...</string>
+    <string name="label_passengers_luggage">ملاحظات خاصة (مقعد أطفال، مرشد...)</string>
+    <string name="hint_passengers_luggage">مثال: مقعد أطفال، سائق يتحدث العربية</string>
+    <string name="label_passengers_count">الركاب</string>
+    <string name="label_luggage_count">الحقائب</string>
+
+    <!-- الأزرار الرئيسية -->
+    <string name="btn_call_vehicle">اطلب سيارة / أرسل الموقع الآن</string>
+    <string name="btn_getting_location">جاري تحديد الموقع...</string>
+    <string name="btn_refresh_location">تحديث الموقع</string>
+    <string name="btn_go_to_tracking">تتبع السيارة القادمة مباشرة</string>
+    <string name="btn_call_driver_phone">اتصال هاتفي بالسائق / العمليات</string>
+    <string name="btn_copy_coords">نسخ</string>
+    <string name="msg_coords_copied">تم نسخ الإحداثيات إلى الحافظة</string>
+
+    <!-- معاينة الموقع -->
+    <string name="card_passenger_location">موقع الاستقبال الحالي الخاص بك</string>
+    <string name="location_not_fetched">لم يتم تحديد الموقع بعد. عند الضغط على زر الطلب سيتم جلب إحداثيات GPS تلقائياً.</string>
+    <string name="address_resolving">جاري استخراج العنوان...</string>
+    <string name="address_unavailable">تم جلب الإحداثيات (العنوان التفصيلي غير متاح)</string>
+
+    <!-- شاشة التتبع -->
+    <string name="card_vehicle_tracking">تتبع سيارة VIP المتجهة إليك</string>
+    <string name="mode_simulation">وضع المحاكاة المباشرة</string>
+    <string name="mode_remote_api">وضع الخادم المباشر (API)</string>
+    <string name="label_driver_vehicle">السيارة والكابتن المخصص</string>
+    <string name="label_distance">المسافة المتبقية</string>
+    <string name="label_eta">الوقت المتوقع للوصول</string>
+    <string name="label_vehicle_coords">إحداثيات السيارة</string>
+    <string name="label_last_updated">آخر تحديث</string>
+    <string name="unit_minutes">%1$d دقيقة</string>
+    <string name="unit_arriving_now">وصلت / قريبة جداً</string>
+    <string name="btn_open_vehicle_in_maps">فتح موقع السيارة في خرائط جوجل</string>
+    <string name="btn_open_route_directions">عرض مسار الوصول في الخريطة</string>
+    <string name="btn_start_demo_tracking">بدء / إعادة تشغيل التتبع</string>
+    <string name="btn_stop_tracking">إيقاف التتبع</string>
+    <string name="btn_contact_whatsapp_again">مراسلة السائق عبر واتساب</string>
+    <string name="route_progress_title">الاقتراب من نقطة الاستقبال</string>
+
+    <!-- سجل الطلبات -->
+    <string name="section_recent_requests">طلبات النقل الأخيرة</string>
+    <string name="history_empty">لا توجد طلبات سابقة بعد. ستظهر طلبات النقل الخاصة بك هنا لإعادة استخدامها بضغطة واحدة.</string>
+    <string name="btn_repeat_request">تعبئة البيانات في النموذج</string>
+    <string name="btn_clear_history">مسح السجل</string>
+
+    <!-- إعدادات العمليات -->
+    <string name="settings_title">إعدادات رقم الواتساب والخادم</string>
+    <string name="settings_whatsapp_label">رقم واتساب العمليات (مع رمز الدولة)</string>
+    <string name="settings_api_label">رابط API لتتبع السيارة</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_reset_defaults">استعادة الافتراضي</string>
+
+    <!-- الأذونات والأخطاء -->
+    <string name="error_permission_denied">تم رفض إذن الموقع. يرجى السماح بالوصول إلى GPS لإرسال موقعك.</string>
+    <string name="error_gps_disabled">تعذر الحصول على الموقع. يرجى التأكد من تفعيل خدمة الموقع GPS في جهازك.</string>
+    <string name="error_whatsapp_not_found">تعذر فتح تطبيق واتساب مباشرة. جاري الفتح عبر المتصفح.</string>
+    <string name="error_api_fallback">تعذر الاتصال بالخادم المباشر؛ يتم عرض بيانات المحاكاة للاختبار.</string>
+
+    <!-- قالب رسالة واتساب -->
+    <string name="wa_msg_header">🚖 *طلب نقل سياحي / سيارة خاصة VIP*</string>
+    <string name="wa_msg_vehicle_class">🚘 *فئة السيارة:* %1$s</string>
+    <string name="wa_msg_scenario">📌 *نوع الخدمة:* %1$s</string>
+    <string name="wa_msg_guest_name">🪪 *اسم الضيف / الاستقبال:* %1$s</string>
+    <string name="wa_msg_flight_code">✈️ *رقم الرحلة / الوقت:* %1$s</string>
+    <string name="wa_msg_counts">👥 *السعة:* %1$d ركاب، %2$d حقائب</string>
+    <string name="wa_msg_address">📍 *عنوان الاستلام:* %1$s</string>
+    <string name="wa_msg_coords">🧭 *إحداثيات GPS:* %1$s</string>
+    <string name="wa_msg_maps_link">🗺️ *رابط خرائط جوجل:* %1$s</string>
+    <string name="wa_msg_destination">🏁 *الوجهة / المسار:* %1$s</string>
+    <string name="wa_msg_passenger_note">📝 *ملاحظات خاصة:* %1$s</string>
+    <string name="wa_msg_footer">يرجى تأكيد بيانات السيارة المخصصة والوقت المتوقع للوصول.</string>
+</resources>

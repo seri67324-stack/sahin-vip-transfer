@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">Şahin VIP Transfer</string>
+    <string name="app_subtitle">Özel Turizm &amp; Karşılama Hizmeti</string>
+
+    <!-- Sekmeler -->
+    <string name="tab_call">Transfer Çağır</string>
+    <string name="tab_track">Aracı Takip Et</string>
+    <string name="tab_history">Taleplerim</string>
+
+    <!-- Çağrı Durumları -->
+    <string name="status_idle">VIP Transfer Çağrısına Hazır</string>
+    <string name="status_fetching_location">1/4 • GPS Konumunuz Yüksek Doğrulukla Alınıyor...</string>
+    <string name="status_whatsapp_ready">2/4 • WhatsApp Çağrısı Hazırlandı / Gönderildi</string>
+    <string name="status_vehicle_en_route">3/4 • VIP Araç Yolda (Canlı Takip Aktif)</string>
+    <string name="status_vehicle_arriving">4/4 • Araç Konumunuza Yaklaştı / Vardı!</string>
+
+    <!-- VIP Araç Sınıfı Seçimi -->
+    <string name="section_vehicle_class">VIP Araç Sınıfı Seçin</string>
+    <string name="vehicle_vito_title">Mercedes Vito VIP</string>
+    <string name="vehicle_vito_cap">1-6 Yolcu • 6 Valiz</string>
+    <string name="vehicle_sprinter_title">Mercedes Sprinter</string>
+    <string name="vehicle_sprinter_cap">7-16 Yolcu • Grup/Tur</string>
+    <string name="vehicle_sedan_title">Executive Sedan</string>
+    <string name="vehicle_sedan_cap">1-3 Yolcu • Business</string>
+
+    <!-- Hızlı Turizm Senaryoları -->
+    <string name="section_quick_scenarios">Hızlı Turizm Senaryosu Seçin</string>
+    <string name="scenario_airport">✈️ Havalimanı Transferi</string>
+    <string name="scenario_hotel">🏨 Otel / Konaklama</string>
+    <string name="scenario_tour">🗺️ Günlük Gezi / Tur</string>
+    <string name="scenario_intercity">🛣️ Şehirlerarası Transfer</string>
+
+    <!-- Senaryo Hazır Metinleri -->
+    <string name="preset_airport">Havalimanı VIP Karşılama / Transfer</string>
+    <string name="preset_hotel">Otel - Konaklama Özel Transferi</string>
+    <string name="preset_tour">Özel Şoförlü Günlük Gezi / Tur Rotası</string>
+    <string name="preset_intercity">Şehirlerarası Özel VIP Transfer</string>
+
+    <!-- Form Alanları -->
+    <string name="section_trip_details">Transfer &amp; Karşılama Bilgileri (Opsiyonel)</string>
+    <string name="label_guest_name">Karşılama Tabelası İsim / Misafir Adı</string>
+    <string name="hint_guest_name">Örn: Sn. Ahmet Yılmaz</string>
+    <string name="label_flight_code">Uçuş Kodu / Karşılama Saati</string>
+    <string name="hint_flight_code">Örn: TK1984 • 16:30</string>
+    <string name="label_destination">Gidilecek Yer / Tur Rotası / Otel veya Havalimanı</string>
+    <string name="hint_destination">Örn: İstanbul Havalimanı (IST), Sultanahmet Otel...</string>
+    <string name="label_passengers_luggage">Ekstra Not (Bebek Koltuğu, Özel İstek vb.)</string>
+    <string name="hint_passengers_luggage">Örn: 1 Bebek Koltuğu, VIP İkram, İngilizce Rehber</string>
+    <string name="label_passengers_count">Yolcu</string>
+    <string name="label_luggage_count">Valiz</string>
+
+    <!-- Ana Butonlar -->
+    <string name="btn_call_vehicle">ARAÇ ÇAĞIR / KONUM GÖNDER</string>
+    <string name="btn_getting_location">KONUM ALINIYOR...</string>
+    <string name="btn_refresh_location">Konumu Yenile</string>
+    <string name="btn_go_to_tracking">Gelen Aracı Canlı Takip Et</string>
+    <string name="btn_call_driver_phone">Operasyon / Kaptanı Ara</string>
+    <string name="btn_copy_coords">Kopyala</string>
+    <string name="msg_coords_copied">Konum panoya kopyalandı</string>
+
+    <!-- Konum Önizleme -->
+    <string name="card_passenger_location">Anlık Bulunduğunuz Konum</string>
+    <string name="location_not_fetched">Henüz konum alınmadı. Çağrı butonuna bastığınızda GPS konumunuz otomatik alınır.</string>
+    <string name="address_resolving">Adres çözümleniyor...</string>
+    <string name="address_unavailable">Koordinat alındı (Açık adres çözümlenemedi)</string>
+
+    <!-- Takip Ekranı -->
+    <string name="card_vehicle_tracking">Yönlendirilen VIP Araç Takibi</string>
+    <string name="mode_simulation">Canlı Simülasyon Modu</string>
+    <string name="mode_remote_api">Canlı Sunucu (API) Modu</string>
+    <string name="label_driver_vehicle">Atanan Araç &amp; Kaptan</string>
+    <string name="label_distance">Kalan Mesafe</string>
+    <string name="label_eta">Tahmini Varış (ETA)</string>
+    <string name="label_vehicle_coords">Araç Koordinatı</string>
+    <string name="label_last_updated">Son Güncelleme</string>
+    <string name="unit_minutes">%1$d dk</string>
+    <string name="unit_arriving_now">Üzerinizde / Vardı</string>
+    <string name="btn_open_vehicle_in_maps">Aracı Haritada Aç (Google Maps)</string>
+    <string name="btn_open_route_directions">Yol Tarifi &amp; Rotayı Aç</string>
+    <string name="btn_start_demo_tracking">Takibi Başlat / Yeniden Simüle Et</string>
+    <string name="btn_stop_tracking">Takibi Durdur</string>
+    <string name="btn_contact_whatsapp_again">Şoföre WhatsApp\'tan Yaz</string>
+    <string name="route_progress_title">Karşılama Noktasına Yaklaşım</string>
+
+    <!-- Geçmiş Talepler & Favori Rotalar -->
+    <string name="section_recent_requests">Son Transfer Taleplerim</string>
+    <string name="history_empty">Henüz oluşturulmuş bir transfer talebiniz bulunmuyor. İlk VIP çağrınızı oluşturduğunuzda burada listelenir.</string>
+    <string name="btn_repeat_request">Bilgileri Forma Doldur</string>
+    <string name="btn_clear_history">Geçmişi Temizle</string>
+
+    <!-- Operasyon Ayarları Diyaloğu -->
+    <string name="settings_title">Operasyon &amp; Sunucu Ayarları</string>
+    <string name="settings_whatsapp_label">WhatsApp Hattı (Ülke Koduyla)</string>
+    <string name="settings_api_label">Canlı Araç Takip JSON API Adresi</string>
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_reset_defaults">Varsayılana Dön</string>
+
+    <!-- İzin ve Hata Mesajları -->
+    <string name="error_permission_denied">Konum izni verilmedi. Lütfen araç çağırmak için GPS konum iznini onaylayın.</string>
+    <string name="error_gps_disabled">Konum alınamadı. Lütfen cihazınızın GPS / Konum servisinin açık olduğundan emin olun.</string>
+    <string name="error_whatsapp_not_found">WhatsApp açılamadı. Bağlantı tarayıcı üzerinden açılıyor.</string>
+    <string name="error_api_fallback">Canlı API yanıt vermedi, kesintisiz test için simülasyon verisi gösteriliyor.</string>
+
+    <!-- WhatsApp Mesaj Şablonu -->
+    <string name="wa_msg_header">🚖 *VIP TURİZM / ÖZEL TRANSFER TALEBİ*</string>
+    <string name="wa_msg_vehicle_class">🚘 *Araç Sınıfı:* %1$s</string>
+    <string name="wa_msg_scenario">📌 *Hizmet Türü:* %1$s</string>
+    <string name="wa_msg_guest_name">🪪 *Misafir / Tabela Adı:* %1$s</string>
+    <string name="wa_msg_flight_code">✈️ *Uçuş / Karşılama Saati:* %1$s</string>
+    <string name="wa_msg_counts">👥 *Kapasite:* %1$d Yolcu, %2$d Bagaj</string>
+    <string name="wa_msg_address">📍 *Alınacak Adres:* %1$s</string>
+    <string name="wa_msg_coords">🧭 *GPS Koordinatı:* %1$s</string>
+    <string name="wa_msg_maps_link">🗺️ *Harita Konumu:* %1$s</string>
+    <string name="wa_msg_destination">🏁 *Gidilecek Yer / Rota:* %1$s</string>
+    <string name="wa_msg_passenger_note">📝 *Özel Not:* %1$s</string>
+    <string name="wa_msg_footer">Lütfen yönlendirilen aracın ve kaptanın bilgisini paylaşabilir misiniz?</string>
+</resources>

@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">Sahin VIP Transfer</string>
+    <string name="app_subtitle">Private Tourism &amp; Chauffeur Service</string>
+
+    <!-- Tabs -->
+    <string name="tab_call">Request Transfer</string>
+    <string name="tab_track">Track Vehicle</string>
+    <string name="tab_history">My Trips</string>
+
+    <!-- Call Status Flow -->
+    <string name="status_idle">Ready for VIP Transfer Request</string>
+    <string name="status_fetching_location">1/4 • Acquiring High-Accuracy GPS Location...</string>
+    <string name="status_whatsapp_ready">2/4 • WhatsApp Request Ready / Sent</string>
+    <string name="status_vehicle_en_route">3/4 • VIP Vehicle En Route (Live Tracking Active)</string>
+    <string name="status_vehicle_arriving">4/4 • Vehicle Approaching / Arrived at Pickup!</string>
+
+    <!-- VIP Vehicle Class -->
+    <string name="section_vehicle_class">Select VIP Vehicle Class</string>
+    <string name="vehicle_vito_title">Mercedes Vito VIP</string>
+    <string name="vehicle_vito_cap">1-6 Pax • 6 Suitcases</string>
+    <string name="vehicle_sprinter_title">Mercedes Sprinter</string>
+    <string name="vehicle_sprinter_cap">7-16 Pax • Group/Tour</string>
+    <string name="vehicle_sedan_title">Executive Sedan</string>
+    <string name="vehicle_sedan_cap">1-3 Pax • Business</string>
+
+    <!-- Quick Tourism Scenarios -->
+    <string name="section_quick_scenarios">Quick Tourism Scenarios</string>
+    <string name="scenario_airport">✈️ Airport Transfer</string>
+    <string name="scenario_hotel">🏨 Hotel / Resort</string>
+    <string name="scenario_tour">🗺️ Daily Sightseeing Tour</string>
+    <string name="scenario_intercity">🛣️ Intercity Transfer</string>
+
+    <!-- Scenario Presets -->
+    <string name="preset_airport">Airport VIP Meet &amp; Greet Transfer</string>
+    <string name="preset_hotel">Hotel / Accommodation Private Transfer</string>
+    <string name="preset_tour">Private Chauffeur Daily City / Regional Tour</string>
+    <string name="preset_intercity">Intercity Private VIP Transfer</string>
+
+    <!-- Form Fields -->
+    <string name="section_trip_details">Transfer &amp; Meet-Greet Details (Optional)</string>
+    <string name="label_guest_name">Guest Name / Welcome Sign</string>
+    <string name="hint_guest_name">e.g., Mr. John Carter</string>
+    <string name="label_flight_code">Flight Number / Pickup Time</string>
+    <string name="hint_flight_code">e.g., TK1984 • 16:30</string>
+    <string name="label_destination">Destination / Tour Route / Hotel or Airport</string>
+    <string name="hint_destination">e.g., Istanbul Airport (IST), Grand Hotel...</string>
+    <string name="label_passengers_luggage">Special Requests (Child Seat, Guide, etc.)</string>
+    <string name="hint_passengers_luggage">e.g., 1 Child Seat, English Speaking Driver</string>
+    <string name="label_passengers_count">Guests</string>
+    <string name="label_luggage_count">Bags</string>
+
+    <!-- Main Buttons -->
+    <string name="btn_call_vehicle">REQUEST VEHICLE / SEND LOCATION</string>
+    <string name="btn_getting_location">GETTING GPS LOCATION...</string>
+    <string name="btn_refresh_location">Refresh GPS</string>
+    <string name="btn_go_to_tracking">Track Incoming Vehicle Live</string>
+    <string name="btn_call_driver_phone">Call Dispatch / Chauffeur</string>
+    <string name="btn_copy_coords">Copy</string>
+    <string name="msg_coords_copied">Coordinates copied to clipboard</string>
+
+    <!-- Location Preview -->
+    <string name="card_passenger_location">Your Current Pickup Location</string>
+    <string name="location_not_fetched">Location not fetched yet. Pressing the request button automatically gets your GPS coordinates.</string>
+    <string name="address_resolving">Resolving street address...</string>
+    <string name="address_unavailable">Coordinates acquired (Street address unavailable)</string>
+
+    <!-- Tracking Screen -->
+    <string name="card_vehicle_tracking">Assigned VIP Vehicle Tracking</string>
+    <string name="mode_simulation">Live Simulation Mode</string>
+    <string name="mode_remote_api">Live Backend (API) Mode</string>
+    <string name="label_driver_vehicle">Assigned Vehicle &amp; Chauffeur</string>
+    <string name="label_distance">Remaining Distance</string>
+    <string name="label_eta">Estimated Arrival (ETA)</string>
+    <string name="label_vehicle_coords">Vehicle Coordinates</string>
+    <string name="label_last_updated">Last Updated</string>
+    <string name="unit_minutes">%1$d min</string>
+    <string name="unit_arriving_now">Arriving / Here</string>
+    <string name="btn_open_vehicle_in_maps">Open Vehicle in Google Maps</string>
+    <string name="btn_open_route_directions">Open Live Route Directions</string>
+    <string name="btn_start_demo_tracking">Start / Restart Tracking</string>
+    <string name="btn_stop_tracking">Stop Tracking</string>
+    <string name="btn_contact_whatsapp_again">Message Chauffeur on WhatsApp</string>
+    <string name="route_progress_title">Approach to Pickup Point</string>
+
+    <!-- Trip History -->
+    <string name="section_recent_requests">Recent Transfer Requests</string>
+    <string name="history_empty">No transfer requests yet. Your recent VIP transfer requests will appear here for one-tap reuse.</string>
+    <string name="btn_repeat_request">Load into Request Form</string>
+    <string name="btn_clear_history">Clear History</string>
+
+    <!-- Dispatch Settings Dialog -->
+    <string name="settings_title">Dispatch &amp; Backend Settings</string>
+    <string name="settings_whatsapp_label">Dispatch WhatsApp Number (with country code)</string>
+    <string name="settings_api_label">Live Vehicle Tracking JSON API URL</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_reset_defaults">Reset Defaults</string>
+
+    <!-- Permissions & Errors -->
+    <string name="error_permission_denied">Location permission denied. Please grant GPS access to send your pickup point.</string>
+    <string name="error_gps_disabled">Could not obtain location. Please ensure device GPS / Location services are enabled.</string>
+    <string name="error_whatsapp_not_found">WhatsApp could not be opened directly. Opening via browser link.</string>
+    <string name="error_api_fallback">Live API unreachable; displaying simulated vehicle telemetry for testing.</string>
+
+    <!-- WhatsApp Message Template -->
+    <string name="wa_msg_header">🚖 *VIP TOURISM / PRIVATE TRANSFER REQUEST*</string>
+    <string name="wa_msg_vehicle_class">🚘 *Vehicle Class:* %1$s</string>
+    <string name="wa_msg_scenario">📌 *Service Type:* %1$s</string>
+    <string name="wa_msg_guest_name">🪪 *Guest / Welcome Sign:* %1$s</string>
+    <string name="wa_msg_flight_code">✈️ *Flight / Pickup Time:* %1$s</string>
+    <string name="wa_msg_counts">👥 *Capacity:* %1$d Guests, %2$d Bags</string>
+    <string name="wa_msg_address">📍 *Pickup Address:* %1$s</string>
+    <string name="wa_msg_coords">🧭 *GPS Coordinates:* %1$s</string>
+    <string name="wa_msg_maps_link">🗺️ *Google Maps Link:* %1$s</string>
+    <string name="wa_msg_destination">🏁 *Destination / Route:* %1$s</string>
+    <string name="wa_msg_passenger_note">📝 *Special Note:* %1$s</string>
+    <string name="wa_msg_footer">Please confirm the assigned VIP vehicle and estimated arrival time.</string>
+</resources>
